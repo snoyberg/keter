@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.0
+
+- Fix parsing of keter YAML config key: `healthcheck-path` (as already
+  documented) instead of orphan `app-crash-hook`. [347](https://github.com/snoyberg/keter/pull/347)
+
 ## 2.4.1
 
 - Fix misleading usage message and silent directory creation when the

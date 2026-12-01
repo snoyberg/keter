@@ -201,7 +201,7 @@ instance ParseYamlFile KeterConfig where
             <*> o .:? "missing-host-response-file"
             <*> o .:? "proxy-exception-response-file"
             <*> o .:? "rotate-logs" .!= True
-            <*> o .:? "app-crash-hook"
+            <*> o .:? "healthcheck-path"
             <*> o .:? "graceful-drain-micros"
 
 -- | Whether we should force redirect to HTTPS routes.

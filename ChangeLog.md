@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.1
+
+- Widen `tls` upper bound from `<2.5` to `<2.7` for tls 2.5.x and 2.6.x
+  compatibility, which Stackage nightly moves to.
+
 ## 2.5.0
 
 - Fix parsing of keter YAML config key: `healthcheck-path` (as already
